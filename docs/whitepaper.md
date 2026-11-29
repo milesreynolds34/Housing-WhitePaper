@@ -204,15 +204,55 @@ Students were also asked to rate potential university housing initiatives. Expan
 
 ### 3.1 An Institutional Alternative to Traditional Housing Construction {#alternative}
 
+UCSB must address the current needs of undergraduate renters while continuing to build on-campus housing. Construction remains essential, but students signing leases now cannot wait years for new residences. 
+
+A university-directed master-leasing program, paired with selective acquisition of Isla Vista apartment complexes, provides more immediate relief. Under master-leasing, UCSB would contract directly with property owners and subsequently provide units to students through university-administered agreements. This model could give UCSB greater influence over lease length, rental terms, occupancy standards, and maintenance. Buying selected properties would provide longer-term control. This would not increase the housing supply; however, it could provide an opportunity to improve management of existing housing while reducing the vulnerabilities in [Section 2.1](#rental-economy). The proposed initiative would operate through both master-leasing properties to provide more institutional oversight and selectively acquiring residential complexes to establish longer-term university control. 
+
 ### 3.2 Restructuring Rental Agreements {#agreements}
+
+Master-leasing could help align Isla Vista housing contracts with UCSB’s academic calendar. As [Section 2.1](#rental-economy) explains, many private rentals require twelve-month leases even though the academic year is roughly nine months. The university could offer students nine-month contracts similar to its existing undergraduate apartment arrangements [\[7\]](#ref-7). Students returning home, pursuing internships, or relocating from employment during the summer would avoid paying for months they do not occupy, provided UCSB negotiates sustainable terms. 
+
+Landlords may still require twelve months of payment. The university would therefore need to negotiate discounts, offer optional summer housing, or find funding to cover vacant months. These costs must be considered before promising lower student rents. UCSB should calculate the difference between a twelve-month master lease and a nine-month student contract before deciding which buildings or contract structures are viable. 
+
+Additionally, UCSB could simplify the application process; a centralized system with clear pricing, standardized deadlines, and consistent contracts would reduce the uncertainty of committing to housing as early as October or November, often before academic or financial circumstances are determined. While this would not eliminate competition for limited housing, it could make the process more predictable. Students could compare options without signing a private contract simply because it is the first one offered. Given that 59.6% of survey respondents rated finding housing at least 3 out of 5 in difficulty, improving accessibility and transparency of the leasing process would address a documented concern.
 
 ### 3.3 Addressing Overcrowding and Residential Conditions {#overcrowding}
 
+The proposed initiative could also improve living conditions in participating properties. As reported in [Section 2.5](#survey), 51.1% of survey respondents live in double-occupancy bedrooms and 27.7% in triples. Shared rooms are not necessarily unsafe, but high occupancy can reduce privacy and increase stress, as established by Baron et al. [\[5\]](#ref-5).  
+
+Before entering agreements, UCSB should inspect prospective properties for building conditions, legal occupancy limits, and maintenance needs. It could then apply consistent residential standards and provide an online system for reporting and tracking repairs. These measures would give students clearer channels for resolving problems. A central reporting system would also allow UCSB to identify recurring maintenance issues across buildings rather than considering each complaint as an isolated dispute. However, lowering the number of occupants without lowering a property’s total rent could raise the cost per student. To combat this, UCSB would need to balance residential standards with affordability to ensure improvements in housing conditions do not restrict accommodations.
+
 ### 3.4 Institutional Precedents: Tropicana and Other UC Campuses {#precedents}
+
+UCSB has already incorporated privately developed housing into its residential portfolio. In 2015, it acquired Tropicana Gardens, Tropicana Del Norte, and Tropicana Villas, together housing approximately 1,050 students [\[8\]](#ref-8). More recently, the university received approval to acquire the Soltara Apartments in downtown Santa Barbara for workforce housing [\[9\]](#ref-9). A 2026 master lease for 36 apartments at Alena on Haley was also announced [\[10\]](#ref-10).
+
+Although these downtown properties serve employees rather than undergraduates, they demonstrate experience with acquisition and leasing. The experiences of other universities, discussed in [Section 2.3](#systemwide), show another form of institutional involvement [\[11\]](#ref-11). The University of San Diego’s Pacific Ridge program provides a more direct example of master-leasing private apartments for students [\[12\]](#ref-12). Building on these approaches, UCSB could begin with leases, which require less upfront capital than purchases, and consider acquisitions where longer-term control is worthwhile.
 
 ### 3.5 Implementation Framework {#framework}
 
+UCSB should introduce the initiative via a small pilot before expanding to additional Isla Vista locations. Using mapping systems, property records, rental data, and building assessments, the university could compare buildings by location, cost, available units, occupancy capacity, and maintenance needs. Proximity to campus would be especially important given Isla Vista’s constrained boundaries and the transportation challenges discussed in [Section 1.2](#purpose). 
+
+The university would then negotiate rent, maintenance duties, and occupancy terms with each owner. Financial planning must account for summer vacancies and operating expenses. For example, a unit leased for $4,000 a month costs $48,000 annually. Four students paying for nine months requires UCSB to charge about $1,333 per student per month. Master-leasing therefore does not guarantee savings without favorable terms or subsidies. For comparison, UCSB’s published 2026-27 undergraduate apartment rates range from $868 to $1,736 per month, depending on room type [\[13\]](#ref-13). 
+
+The proposed implementation would follow four stages:
+
+| Phase | Proposed Action |
+| :--- | :--- |
+| **1. Property Assessment** | Identify available residential properties and compare costs, occupancy, condition, and campus accessibility |
+| **2. Contract Negotiation** | Establish master-lease agreements outlining rental obligations, maintenance responsibilities, and student housing requirements |
+| **3. Pilot Implementation** | Introduce university-administered housing contracts and centralized applications, repair requests, and resident communications |
+| **4. Program Evaluation** | Assess housing affordability, resident satisfaction, maintenance response, and financial sustainability before expanding |
+
+*Table 3.1. Proposed four-phase implementation framework for UCSB’s university-directed master-leasing initiative.*
+
+Survey results could help set priorities. [Section 2.5](#survey) found that many respondents pay $1,000 or more per month, including 39.1% paying at least $1,300. Affordability should be kept as a primary concern. UCSB could compare rents, maintenance response times, and resident satisfaction against initial survey findings, and these results would determine whether additional leases or acquisitions are justified. 
+
 ### 3.6 Long-Term Viability and Expected Impact {#viability}
+
+Master-leasing and strategic acquisition would not solve Isla Vista’s housing shortage, but they could improve lease terms, property oversight, and financial stability for some students. Better housing security could also support students’ well-being and academic work, as discussed in [Section 2.4](#psychosocial). 
+
+However, success would depend on affordable agreements and protections for current tenants. Because the program adds no new units, UCSB should prioritize vacant properties and avoid unnecessarily displacing residents. It should also monitor effects on the surrounding rental market. Ultimately, these measures should complement, not replace, its commitments to build more campus housing. 
+
 
 ## 4. Call to Action {#call-to-action}
 
@@ -233,17 +273,6 @@ Isla Vista’s housing problems cannot be addressed through construction alone. 
 Solving the off-campus crisis requires looking beyond long-term campus construction. Meaningful relief depends on UCSB’s ability to improve rental conditions for currently enrolled students, many of whom face high housing costs, restrictive leases, and overcrowded living arrangements. These conditions can place additional strain on students’ finances, well-being, and academic performance. Through master-leasing and targeted property acquisitions, UCSB could extend university oversight into the off-campus rental market and provide more stable housing options while new residences are developed. 
 
 As the institution responsible for enrolling and educating these students, UCSB has both an opportunity and a responsibility to address the housing conditions affecting their education. Isla Vista’s housing crisis reflects years of imbalance between enrollment growth and residential capacity, a problem that long-term construction alone cannot immediately resolve. The recommendations outlined in this white paper offer practical steps toward improving existing housing conditions without abandoning future development. By taking a more active role as an institution, UCSB can begin addressing the needs of current students rather than relying solely on housing promised to future ones.  
-
-#For Later, Not Part of Project
-| Measure | Items | Cost |
-| :---- | :---- | :---- |
-| Measure 1 | City Walls | $1.75 billion |
-| Measure 2 | Munitions | $50 million |
-| Measure 3 | Research | $25 million |
-| Measure 4 | Food Supplies | $34 million |
-| **Total** | | **$1.859 billion** |
-
-<p><strong>Table 1.</strong> Economic analysis.</p>
 
 ---
 
