@@ -59,7 +59,9 @@ Cut off from viable regional alternatives, undergrad renters lack the basic cons
 <div className="side-by-side-text">
 
 - **Per-Bed and Subdivided Rental Structures:** Traditional multi-family floor plans are routinely converted to maximize per-person occupancy. Landlords often lease properties on an individual or per-bed basis, incentivizing the subdivision of standard double bedrooms into forced triples and quad configurations. This structural reconfiguration artificially inflates the revenue generated per square foot while placing greater demand on aging units.
+
 - **Mandatory 12-Month Contract Terms:** Despite university academic instruction running across a standard nine-month calendar from late September into mid-June, private leases in Isla Vista almost universally mandate full twelve-month terms running through the summer. Students who leave for the summer are compelled to either absorb three months of rent or find a subtenant. While a secondary informal subleasing market does exist, excessive local supply during summer months forces students to heavily discount their rates or take total financial losses. Some rental companies even go as far as to not allow subleasing as part of their initial leases.
+
 - **Accelerated Off-Cycle Leasing Timelines:** Property management firms enforce an aggressive leasing calendar; Students are compelled to sign legally binding commitments up to ten months in advance of the occupancy year. Undergraduates are routinely pressured into signing non-refundable lease agreements for the subsequent academic year as early as October or November of their current fall term. This compressed cycle exploits student housing anxiety, suppresses price comparison, and locks sophomores, juniors, and seniors into rigid contracts often before their academic trajectories, financial circumstances, or even roommate configurations are stabilized.
 
 </div>
