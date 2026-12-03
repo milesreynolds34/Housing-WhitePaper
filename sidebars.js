@@ -43,7 +43,7 @@ const sidebars = {
       items: [
         { type: 'link', label: '2.1 The IV Rental Economy', href: `${PAPER}#rental-economy` },
         { type: 'link', label: '2.2 Construction Bottlenecks', href: `${PAPER}#bottlenecks` },
-        { type: 'link', label: '2.3 Systemwide Context', href: `${PAPER}#systemwide` },
+        { type: 'link', label: '2.3 UC Systemwide Context', href: `${PAPER}#systemwide` },
         { type: 'link', label: '2.4 Psychosocial & Academic Costs', href: `${PAPER}#psychosocial` },
         { type: 'link', label: '2.5 Primary Survey Findings', href: `${PAPER}#survey` },
       ],
