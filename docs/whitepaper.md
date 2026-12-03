@@ -32,6 +32,7 @@ Regional attention frequently focuses on stalled campus construction timelines a
 The purpose of this white paper is to evaluate the viability of an institutional alternative to traditional housing construction: university-directed master-leasing and strategic acquisition of existing multi-family residential complexes already located within Isla Vista. By stepping directly into the off-campus rental ecosystem, the university can serve as a stabilizing oversight over private student housing, transition predatory lease terms into more student-friendly contracts, and safeguard baseline health and residential standards.
 
 **The Captive Market**
+
 Isla Vista occupies a constrained geographic footprint of 0.595 square miles. It is bounded by the Pacific Ocean to the south, the Santa Barbara Airport and environmentally protected wetlands to the west and north, and the main UCSB campus to the east. Being physically enclosed and directly adjacent to campus facilities, Isla Vista functions as a captive rental market. Undergrads who do not secure university-owned housing—which is a lottery for second-years and beyond—have limited practical alternatives within commuting distance. Outlying areas in Goleta, Santa Barbara proper, and Ventura County present severe logistical challenges, including constrained public transit and restricted campus commuter parking permits. 
 
 ![Aerial overview of Isla Vista](/img/fig-1.2.png)
